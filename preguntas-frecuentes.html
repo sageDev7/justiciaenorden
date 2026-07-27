@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="only light">
+  <title>Preguntas Frecuentes — Justicia en Orden</title>
+  <meta name="description" content="Respuestas a las dudas más comunes sobre pensión de alimentos, divorcios, relación directa y regular, y otros trámites de familia y civiles en Chile." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════════ -->
+<nav class="nav" id="navbar">
+  <a class="nav-logo" href="index.html">
+    <img src="logo-sintexto-light.png" class="logo-light" alt="Justicia en Orden" />
+    <img src="logo-sintexto-dark.png" class="logo-dark" alt="Justicia en Orden" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="areas-de-practica.html">Áreas de Práctica</a></li>
+    <li><a href="preguntas-frecuentes.html" class="active">Preguntas Frecuentes</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/56957784799" target="_blank" class="nav-cta">WhatsApp</a>
+</nav>
+<button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+  <div class="hamburger-inner">
+    <span></span><span></span><span></span>
+  </div>
+</button>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <img src="logo-sintexto-dark.png" class="mnav-logo" alt="Justicia en Orden" />
+  <div class="mnav-divider"></div>
+  <a href="index.html" onclick="toggleMenu()">Inicio</a>
+  <a href="nosotros.html" onclick="toggleMenu()">Nosotros</a>
+  <a href="areas-de-practica.html" onclick="toggleMenu()">Áreas de Práctica</a>
+  <a href="preguntas-frecuentes.html" onclick="toggleMenu()">Preguntas Frecuentes</a>
+  <a href="contacto.html" onclick="toggleMenu()">Contacto</a>
+  <a href="https://wa.me/56957784799" target="_blank" class="btn-solid">WhatsApp</a>
+</div>
+
+<!-- ═══ PAGE HERO ═══════════════════════════════════════════ -->
+<section class="page-hero hero-faq">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-tint"></div>
+  <p class="eyebrow reveal">Preguntas Frecuentes</p>
+  <h1 class="reveal">Resolvemos tus dudas</h1>
+  <p class="page-hero-sub reveal">Respuestas generales sobre cómo trabajamos, y a dudas puntuales sobre los trámites más consultados. Cada caso es distinto — esto es solo un punto de partida.</p>
+</section>
+
+<!-- ═══ PREGUNTAS GENERALES ═════════════════════════════════ -->
+<section class="faq-page">
+  <div class="section-header reveal">
+    <p class="eyebrow">Preguntas Generales</p>
+    <h2>Cómo trabajamos</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Cómo puedo solicitar una asesoría?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Puedes escribirnos por WhatsApp, al correo electrónico indicado en nuestra biografía o mediante mensaje directo en Instagram. Coordinaremos una atención presencial u online.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿En qué materias brindamos asesoría?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Trabajamos principalmente en derecho civil, derecho de familia y derecho laboral. Revisamos tus antecedentes para orientarte sobre las acciones y alternativas aplicables.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿En qué lugares ejercemos?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Atendemos principalmente dentro de la Región de Valparaíso. Las reuniones presenciales se coordinan previamente según la ubicación y las características del caso.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Puedo contratar el servicio desde otra región?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Sí. Actualmente muchas reuniones, presentaciones y gestiones pueden realizarse online. La viabilidad dependerá del procedimiento y del tribunal competente.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Qué debo enviar para evaluar mi caso?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Envíanos un resumen de los hechos, documentos relevantes, resoluciones, fechas importantes y el número de causa, si existe. Esto permitirá orientar tu consulta con mayor precisión.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PREGUNTAS — DERECHO DE FAMILIA ══════════════════════ -->
+<section class="faq-page alt">
+  <div class="section-header reveal">
+    <p class="eyebrow">Derecho de Familia</p>
+    <h2>Dudas frecuentes sobre estos trámites</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Qué puedo hacer si no pagan la pensión?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Solicita la liquidación de la deuda y pide apremios o retención de fondos. El tribunal puede decretar arresto, arraigo, suspensión de licencia y otras medidas de cobro.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Debo ir a mediación antes de demandar alimentos?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Sí. La mediación previa es obligatoria. Si hay acuerdo, se remite al tribunal y tiene fuerza de sentencia; si fracasa, se emite el certificado para presentar la demanda.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Puedo viajar con mi hijo sin autorización del otro progenitor?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Por regla general necesitas autorización notarial de quien no viaja. Si no hay acuerdo o no puedes ubicarlo, debes solicitar autorización al Juzgado de Familia antes del viaje.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Qué hago si no me permiten ver a mi hijo?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Primero debes solicitar mediación familiar. Si no existe acuerdo, con el certificado de mediación frustrada puedes demandar un régimen de relación directa y regular ante el Juzgado de Familia.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Qué hago si un niño está siendo vulnerado en sus derechos?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Cualquier persona puede denunciar ante el Tribunal de Familia. Si existe riesgo inmediato o un posible delito, contacta a Carabineros, PDI o Fiscalía; también puedes llamar al Fono Niños 147.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PREGUNTAS — DERECHO CIVIL ═══════════════════════════ -->
+<section class="faq-page">
+  <div class="section-header reveal">
+    <p class="eyebrow">Derecho Civil</p>
+    <h2>Dudas frecuentes sobre estos trámites</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Qué hago si aparecen transferencias que no reconozco?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Avisa y bloquea de inmediato, presenta el reclamo formal y realiza una denuncia penal. Guarda el número de aviso y entrega al banco el comprobante de la denuncia dentro del plazo legal.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Pueden embargar mi vehículo por una deuda?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Sí. Un tribunal puede ordenar el embargo dentro de un procedimiento de cobro. La medida puede anotarse como limitación al dominio y revisarse en el certificado de anotaciones vigentes.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Puedo cambiar mi nombre o apellido?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Sí, si existe una causal legal: menoscabo moral o material, nombre ridículo o haber sido conocido por más de 5 años con otro nombre. La solicitud judicial requiere abogado.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        <span>¿Cuándo corresponde solicitar una interdicción?</span>
+        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="faq-answer"><p>Cuando una persona adulta no cuenta con facultades mentales suficientes para administrar sus bienes. El Juzgado Civil evalúa los antecedentes y, si corresponde, designa un curador.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═════════════════════════════════════════════════ -->
+<section class="cta-band">
+  <div class="cta-bg"></div>
+  <div class="cta-tint"></div>
+  <p class="eyebrow reveal">Conversemos</p>
+  <h2 class="reveal">¿Tu duda no está en esta lista?</h2>
+  <p class="reveal">Cada caso tiene particularidades propias. Cuéntanos tu situación y te orientamos.</p>
+  <div class="btn-group reveal">
+    <a href="https://wa.me/56957784799" target="_blank" class="btn-solid">Escríbenos por WhatsApp</a>
+    <a href="contacto.html" class="btn-ghost-white">Contacto</a>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo-sintexto-dark.png" alt="Justicia en Orden" />
+      <p class="footer-tagline">Respuestas claras, cercanas y profesionales para resolver tus problemas jurídicos.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="areas-de-practica.html">Áreas de Práctica</a>
+      <a href="preguntas-frecuentes.html">Preguntas Frecuentes</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <a href="https://wa.me/56957784799" target="_blank">WhatsApp: +56 9 5778 4799</a>
+      <a href="https://instagram.com/justiciaenorden" target="_blank">@justiciaenorden</a>
+      <p>Región de Valparaíso, Chile</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Justicia en Orden. Todos los derechos reservados.</span>
+    <span class="footer-credit">Desarrollado por <a href="https://instagram.com/sageedev" target="_blank">@sageeDev</a></span>
+  </div>
+</footer>
+
+<a href="https://wa.me/56957784799" target="_blank" class="wap-float" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<button class="scroll-top-float" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="only light">
+  <title>Nosotros — Justicia en Orden</title>
+  <meta name="description" content="Un equipo jurídico que pone a las personas en el centro. Conoce nuestra visión, propósito y valores." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════════ -->
+<nav class="nav" id="navbar">
+  <a class="nav-logo" href="index.html">
+    <img src="logo-sintexto-light.png" class="logo-light" alt="Justicia en Orden" />
+    <img src="logo-sintexto-dark.png" class="logo-dark" alt="Justicia en Orden" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html" class="active">Nosotros</a></li>
+    <li><a href="areas-de-practica.html">Áreas de Práctica</a></li>
+    <li><a href="preguntas-frecuentes.html">Preguntas Frecuentes</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/56957784799" target="_blank" class="nav-cta">WhatsApp</a>
+</nav>
+<button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+  <div class="hamburger-inner">
+    <span></span><span></span><span></span>
+  </div>
+</button>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <img src="logo-sintexto-dark.png" class="mnav-logo" alt="Justicia en Orden" />
+  <div class="mnav-divider"></div>
+  <a href="index.html" onclick="toggleMenu()">Inicio</a>
+  <a href="nosotros.html" onclick="toggleMenu()">Nosotros</a>
+  <a href="areas-de-practica.html" onclick="toggleMenu()">Áreas de Práctica</a>
+  <a href="preguntas-frecuentes.html" onclick="toggleMenu()">Preguntas Frecuentes</a>
+  <a href="contacto.html" onclick="toggleMenu()">Contacto</a>
+  <a href="https://wa.me/56957784799" target="_blank" class="btn-solid">WhatsApp</a>
+</div>
+
+<!-- ═══ PAGE HERO ═══════════════════════════════════════════ -->
+<section class="page-hero hero-nosotros">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-tint"></div>
+  <p class="eyebrow reveal">Nosotros</p>
+  <h1 class="reveal">Un equipo jurídico que pone a las personas en el centro</h1>
+  <p class="page-hero-sub reveal">Escuchamos tu caso, explicamos tus alternativas y te acompañamos durante cada etapa del proceso.</p>
+</section>
+
+<!-- ═══ QUIÉNES SOMOS ═══════════════════════════════════════ -->
+<section class="about">
+  <div class="about-inner">
+    <div class="about-photo reveal-left">
+      <img src="https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Martillo de juez" />
+    </div>
+    <div class="about-text reveal-right">
+      <p class="eyebrow">Quiénes Somos</p>
+      <h2>Entender tu situación, antes que resolverla</h2>
+      <p class="lead">Sabemos que llegar a instancias legales rara vez es una decisión simple. Por eso, antes de hablar de trámites o plazos, nos tomamos el tiempo de escuchar qué te trajo hasta aquí. Cada consulta empieza con una pregunta simple: ¿qué necesitas resolver, y qué es lo que más te preocupa de ese proceso?</p>
+      <p class="lead">A partir de ahí, ordenamos la información, identificamos los caminos legales disponibles y te los explicamos sin tecnicismos, para que la decisión final sea tuya — informada y sin sorpresas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ QUIÉN TE REPRESENTA ═════════════════════════════════ -->
+<section class="rep">
+  <div class="rep-inner">
+    <div class="rep-photo reveal-left">
+      <img src="abogado.jpg" alt="Francisco Tupia, Abogado" />
+    </div>
+    <div class="rep-text reveal-right">
+      <p class="eyebrow">Quién te representa</p>
+      <h2>Francisco Tupia</h2>
+      <p class="lead">Abogado, titulado ante la Corte Suprema de Justicia de Chile. Está al frente de Justicia en Orden con un mismo criterio en cada caso que toma: información clara desde el primer contacto, plazos realistas y comunicación constante durante todo el proceso — sin dejarte esperando novedades.</p>
+      <p class="lead">Atiende principalmente dentro de la Región de Valparaíso, con la posibilidad de coordinar gestiones a distancia según el tipo de trámite.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ NUESTRO PROPÓSITO ═══════════════════════════════════ -->
+<section class="proposito">
+  <div class="proposito-inner">
+    <div class="proposito-text reveal-left">
+      <p class="eyebrow">Nuestro Propósito</p>
+      <h2>Por qué elegimos explicar antes que solo litigar</h2>
+      <p class="lead">La abogacía tradicional muchas veces deja al cliente afuera de su propio proceso: novedades a cuentagotas y poca claridad sobre lo que realmente está pasando con su caso. Elegimos trabajar distinto: cada gestión que hacemos viene acompañada de una explicación en lenguaje simple — qué estamos haciendo, por qué, y qué puedes esperar a continuación.</p>
+    </div>
+    <div class="proposito-photo reveal-right">
+      <img src="https://images.pexels.com/photos/8730987/pexels-photo-8730987.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Firma de documentos" />
+      <div class="proposito-tag">Atención Personalizada</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ VALORES ═════════════════════════════════════════════ -->
+<section class="values-detail">
+  <div class="section-header reveal">
+    <p class="eyebrow">Nuestros Valores</p>
+    <h2>Lo que guía cada caso que tomamos</h2>
+  </div>
+  <div class="values-detail-grid">
+    <div class="value-detail-item reveal">
+      <span class="value-detail-num">01</span>
+      <h3>Clara</h3>
+      <p>Sin tecnicismos innecesarios. Si algo no se entiende a la primera, lo explicamos de nuevo.</p>
+    </div>
+    <div class="value-detail-item reveal">
+      <span class="value-detail-num">02</span>
+      <h3>Cercana</h3>
+      <p>Disponibles para resolver dudas durante todo el proceso, no solo en la primera consulta.</p>
+    </div>
+    <div class="value-detail-item reveal">
+      <span class="value-detail-num">03</span>
+      <h3>Responsable</h3>
+      <p>Cumplimos los plazos que comprometemos y avisamos apenas hay novedades en tu causa.</p>
+    </div>
+    <div class="value-detail-item reveal">
+      <span class="value-detail-num">04</span>
+      <h3>Profesional</h3>
+      <p>Cada estrategia se arma en base a tu caso concreto, no a una plantilla genérica.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ═════════════════════════════════════════════════ -->
+<section class="cta-band">
+  <div class="cta-bg"></div>
+  <div class="cta-tint"></div>
+  <p class="eyebrow reveal">Conversemos</p>
+  <h2 class="reveal">No enfrentes solo tu problema legal</h2>
+  <p class="reveal">Agenda una consulta y revisemos juntos las alternativas para tu caso.</p>
+  <div class="btn-group reveal">
+    <a href="https://wa.me/56957784799" target="_blank" class="btn-solid">Escríbenos por WhatsApp</a>
+    <a href="contacto.html" class="btn-ghost-white">Contacto</a>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo-sintexto-dark.png" alt="Justicia en Orden" />
+      <p class="footer-tagline">Respuestas claras, cercanas y profesionales para resolver tus problemas jurídicos.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="areas-de-practica.html">Áreas de Práctica</a>
+      <a href="preguntas-frecuentes.html">Preguntas Frecuentes</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <a href="https://wa.me/56957784799" target="_blank">WhatsApp: +56 9 5778 4799</a>
+      <a href="https://instagram.com/justiciaenorden" target="_blank">@justiciaenorden</a>
+      <p>Región de Valparaíso, Chile</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Justicia en Orden. Todos los derechos reservados.</span>
+    <span class="footer-credit">Desarrollado por <a href="https://instagram.com/sageedev" target="_blank">@sageeDev</a></span>
+  </div>
+</footer>
+
+<a href="https://wa.me/56957784799" target="_blank" class="wap-float" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<button class="scroll-top-float" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>

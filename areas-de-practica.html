@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="only light">
+  <title>Áreas de Práctica — Justicia en Orden</title>
+  <meta name="description" content="Derecho de Familia, Derecho Laboral, Derecho Civil, Negligencias Médicas y Asesorías y Representación Judicial. Conoce qué cubre cada área." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════════ -->
+<nav class="nav" id="navbar">
+  <a class="nav-logo" href="index.html">
+    <img src="logo-sintexto-light.png" class="logo-light" alt="Justicia en Orden" />
+    <img src="logo-sintexto-dark.png" class="logo-dark" alt="Justicia en Orden" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="areas-de-practica.html" class="active">Áreas de Práctica</a></li>
+    <li><a href="preguntas-frecuentes.html">Preguntas Frecuentes</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/56957784799" target="_blank" class="nav-cta">WhatsApp</a>
+</nav>
+<button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+  <div class="hamburger-inner">
+    <span></span><span></span><span></span>
+  </div>
+</button>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <img src="logo-sintexto-dark.png" class="mnav-logo" alt="Justicia en Orden" />
+  <div class="mnav-divider"></div>
+  <a href="index.html" onclick="toggleMenu()">Inicio</a>
+  <a href="nosotros.html" onclick="toggleMenu()">Nosotros</a>
+  <a href="areas-de-practica.html" onclick="toggleMenu()">Áreas de Práctica</a>
+  <a href="preguntas-frecuentes.html" onclick="toggleMenu()">Preguntas Frecuentes</a>
+  <a href="contacto.html" onclick="toggleMenu()">Contacto</a>
+  <a href="https://wa.me/56957784799" target="_blank" class="btn-solid">WhatsApp</a>
+</div>
+
+<!-- ═══ PAGE HERO ═══════════════════════════════════════════ -->
+<section class="page-hero hero-areas">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-tint"></div>
+  <p class="eyebrow reveal">Áreas de Práctica</p>
+  <h1 class="reveal">Asesoría y representación en distintas materias</h1>
+  <p class="page-hero-sub reveal">Cada trámite tiene sus propios requisitos y plazos. Te contamos qué cubre cada área para que sepas por dónde empezar.</p>
+</section>
+
+<!-- ═══ ÁREAS (detalle) ═════════════════════════════════════ -->
+<section class="area-detail" id="familia">
+  <div class="area-detail-inner reveal">
+    <span class="area-detail-num">01</span>
+    <h2>Derecho de Familia</h2>
+    <p>Acompañamos los procesos de familia más frecuentes, desde acuerdos entre las partes hasta instancias judiciales cuando no hay consenso.</p>
+    <ul class="area-detail-list">
+      <li>Divorcio de mutuo acuerdo y divorcio unilateral.</li>
+      <li>Demanda y cobro de pensión de alimentos.</li>
+      <li>Relación directa y regular (régimen de visitas).</li>
+      <li>Autorización de salida del país para menores de edad.</li>
+      <li>Reconocimiento de paternidad.</li>
+      <li>Violencia intrafamiliar.</li>
+      <li>Vulneración de derechos de niños, niñas y adolescentes.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="area-detail alt" id="laboral">
+  <div class="area-detail-inner reveal">
+    <span class="area-detail-num">02</span>
+    <h2>Derecho Laboral</h2>
+    <p>Asesoramos a trabajadores en conflictos con sus empleadores, principalmente en procesos de término de la relación laboral.</p>
+    <ul class="area-detail-list">
+      <li>Reclamos por despido.</li>
+      <li>Revisión de liquidaciones y finiquitos.</li>
+      <li>Conflictos laborales en general.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="area-detail" id="civil">
+  <div class="area-detail-inner reveal">
+    <span class="area-detail-num">03</span>
+    <h2>Derecho Civil</h2>
+    <p>Gestionamos trámites civiles frecuentes, desde cobranzas hasta cambios en el estado civil de las personas.</p>
+    <ul class="area-detail-list">
+      <li>Cobranza de deudas y embargos.</li>
+      <li>Solicitud de interdicción.</li>
+      <li>Cambio de nombre o apellido.</li>
+      <li>Reclamos por fraude bancario u operaciones no reconocidas.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="area-detail alt" id="negligencias">
+  <div class="area-detail-inner reveal">
+    <span class="area-detail-num">04</span>
+    <h2>Negligencias Médicas</h2>
+    <p>Asesoramos a pacientes y familiares en casos de negligencia en la atención de salud, evaluando junto a ti la viabilidad de cada reclamo antes de avanzar.</p>
+  </div>
+</section>
+
+<section class="area-detail" id="judicial">
+  <div class="area-detail-inner reveal">
+    <span class="area-detail-num">05</span>
+    <h2>Asesorías y Representación Judicial</h2>
+    <p>Te representamos ante los tribunales competentes en cada una de las materias que trabajamos, acompañándote en todas las instancias del proceso.</p>
+  </div>
+</section>
+
+<!-- ═══ CTA ═════════════════════════════════════════════════ -->
+<section class="cta-band">
+  <div class="cta-bg"></div>
+  <div class="cta-tint"></div>
+  <p class="eyebrow reveal">Conversemos</p>
+  <h2 class="reveal">¿No encuentras tu situación en la lista?</h2>
+  <p class="reveal">Cuéntanos tu caso igual — muchas consultas no encajan en una sola categoría, y podemos orientarte.</p>
+  <div class="btn-group reveal">
+    <a href="https://wa.me/56957784799" target="_blank" class="btn-solid">Escríbenos por WhatsApp</a>
+    <a href="contacto.html" class="btn-ghost-white">Contacto</a>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo-sintexto-dark.png" alt="Justicia en Orden" />
+      <p class="footer-tagline">Respuestas claras, cercanas y profesionales para resolver tus problemas jurídicos.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="areas-de-practica.html">Áreas de Práctica</a>
+      <a href="preguntas-frecuentes.html">Preguntas Frecuentes</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <a href="https://wa.me/56957784799" target="_blank">WhatsApp: +56 9 5778 4799</a>
+      <a href="https://instagram.com/justiciaenorden" target="_blank">@justiciaenorden</a>
+      <p>Región de Valparaíso, Chile</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Justicia en Orden. Todos los derechos reservados.</span>
+    <span class="footer-credit">Desarrollado por <a href="https://instagram.com/sageedev" target="_blank">@sageeDev</a></span>
+  </div>
+</footer>
+
+<a href="https://wa.me/56957784799" target="_blank" class="wap-float" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<button class="scroll-top-float" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>

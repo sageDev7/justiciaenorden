@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="only light">
+  <title>Contacto — Justicia en Orden</title>
+  <meta name="description" content="Contáctate con Justicia en Orden por WhatsApp, Instagram o el formulario. Te respondemos a la brevedad." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════════ -->
+<nav class="nav" id="navbar">
+  <a class="nav-logo" href="index.html">
+    <img src="logo-sintexto-light.png" class="logo-light" alt="Justicia en Orden" />
+    <img src="logo-sintexto-dark.png" class="logo-dark" alt="Justicia en Orden" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="areas-de-practica.html">Áreas de Práctica</a></li>
+    <li><a href="preguntas-frecuentes.html">Preguntas Frecuentes</a></li>
+    <li><a href="contacto.html" class="active">Contacto</a></li>
+  </ul>
+  <a href="https://wa.me/56957784799" target="_blank" class="nav-cta">WhatsApp</a>
+</nav>
+<button class="hamburger" onclick="toggleMenu()" aria-label="Menú">
+  <div class="hamburger-inner">
+    <span></span><span></span><span></span>
+  </div>
+</button>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <img src="logo-sintexto-dark.png" class="mnav-logo" alt="Justicia en Orden" />
+  <div class="mnav-divider"></div>
+  <a href="index.html" onclick="toggleMenu()">Inicio</a>
+  <a href="nosotros.html" onclick="toggleMenu()">Nosotros</a>
+  <a href="areas-de-practica.html" onclick="toggleMenu()">Áreas de Práctica</a>
+  <a href="preguntas-frecuentes.html" onclick="toggleMenu()">Preguntas Frecuentes</a>
+  <a href="contacto.html" onclick="toggleMenu()">Contacto</a>
+  <a href="https://wa.me/56957784799" target="_blank" class="btn-solid">WhatsApp</a>
+</div>
+
+<!-- ═══ PAGE HERO ═══════════════════════════════════════════ -->
+<section class="page-hero hero-contacto">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-tint"></div>
+  <p class="eyebrow reveal">Contacto</p>
+  <h1 class="reveal">Hablemos</h1>
+  <p class="page-hero-sub reveal">Elige cómo escribirnos. Te respondemos a la brevedad para coordinar una consulta presencial u online.</p>
+</section>
+
+<!-- ═══ VÍAS DE CONTACTO ════════════════════════════════════ -->
+<section class="contact-cards">
+  <div class="contact-cards-grid">
+    <a href="https://wa.me/56957784799" target="_blank" class="contact-card">
+      <i class="fa-brands fa-whatsapp"></i>
+      <h3>WhatsApp</h3>
+      <p>La vía más rápida para escribirnos.</p>
+      <span class="value">+56 9 5778 4799</span>
+    </a>
+    <a href="https://instagram.com/justiciaenorden" target="_blank" class="contact-card">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
+      <h3>Instagram</h3>
+      <p>Escríbenos por mensaje directo.</p>
+      <span class="value">@justiciaenorden</span>
+    </a>
+    <div class="contact-card">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.5 7-11a7 7 0 0 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      <h3>Zona de Atención</h3>
+      <p>Reuniones presenciales según ubicación y caso.</p>
+      <span class="value">Región de Valparaíso, Chile</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FORMULARIO + MAPA ═══════════════════════════════════ -->
+<section class="contact-split">
+  <div class="section-header reveal">
+    <p class="eyebrow">Escríbenos</p>
+    <h2>Cuéntanos tu situación</h2>
+    <p class="lead">Completa el formulario con los datos principales de tu caso y te contactamos a la brevedad.</p>
+  </div>
+  <div class="contact-split-grid">
+    <form class="lead-form reveal-left" action="#" method="POST">
+      <div class="form-group">
+        <label for="c-nombre">Nombre y apellido*</label>
+        <input type="text" id="c-nombre" name="nombre" required />
+      </div>
+      <div class="form-group">
+        <label for="c-email">Correo electrónico*</label>
+        <input type="email" id="c-email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="c-telefono">Teléfono (opcional)</label>
+        <input type="tel" id="c-telefono" name="telefono" />
+      </div>
+      <div class="form-group">
+        <label for="c-mensaje">Cuéntanos tu situación*</label>
+        <textarea id="c-mensaje" name="mensaje" required></textarea>
+      </div>
+      <p class="form-required">* Campos obligatorios</p>
+      <button type="submit" class="btn-solid">Enviar</button>
+    </form>
+    <div class="contact-map reveal-right">
+      <iframe src="https://www.google.com/maps?q=Regi%C3%B3n+de+Valpara%C3%ADso,+Chile&z=9&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Zona de atención: Región de Valparaíso"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo-sintexto-dark.png" alt="Justicia en Orden" />
+      <p class="footer-tagline">Respuestas claras, cercanas y profesionales para resolver tus problemas jurídicos.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="areas-de-practica.html">Áreas de Práctica</a>
+      <a href="preguntas-frecuentes.html">Preguntas Frecuentes</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <a href="https://wa.me/56957784799" target="_blank">WhatsApp: +56 9 5778 4799</a>
+      <a href="https://instagram.com/justiciaenorden" target="_blank">@justiciaenorden</a>
+      <p>Región de Valparaíso, Chile</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Justicia en Orden. Todos los derechos reservados.</span>
+    <span class="footer-credit">Desarrollado por <a href="https://instagram.com/sageedev" target="_blank">@sageeDev</a></span>
+  </div>
+</footer>
+
+<a href="https://wa.me/56957784799" target="_blank" class="wap-float" aria-label="WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<button class="scroll-top-float" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>
